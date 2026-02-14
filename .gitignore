@@ -1,0 +1,33 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+venv/
+.env/
+
+# Calibration results and raw data
+camera_calibration/aruco_raw/
+camera_calibration/chessboard_raw/
+camera_calibration/aruco_result/reality/images/
+camera_calibration/aruco_result/unity/images/
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE specific files
+.vscode/
+.idea/
